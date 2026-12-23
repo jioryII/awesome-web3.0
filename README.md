@@ -111,6 +111,10 @@ This repository features impressive collections of resources to learn Web 3.0..
 - ### Web3.js
     - 📄[Official Documentation](https://web3js.readthedocs.io/en/v1.7.0/)
     - 📄[Intro to Web3.js · Ethereum Blockchain Developer Crash Course](https://www.dappuniversity.com/articles/web3-js-intro)
+
+- ### Chain.Love
+    - 📄[Web3 Infrastructure & RPC Provider Directory](https://www.chain.love/)
+    - 📄[Open-Source Infrastructure Database (GitHub)](https://github.com/Chain-Love/chain-love)
   
 
 ## Local blockchain development environment
